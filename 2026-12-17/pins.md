@@ -42,3 +42,5 @@ All 8 pm slots Dec 17-21 already hold pins from other sessions, so these go at 9
 - **Board:** Digital planner board (1122944557029166017)
 - **Image URL:** https://raw.githubusercontent.com/savilar7-coder/lamaisonmx-pins/main/2026-12-17/pin5_student_planner_spring_semester.png
 
+## Scheduling result
+All 5 scheduled in Metricool (brand 7432476, autoPublish) and confirmed with getScheduledPosts on Dec 17: ids 472962084, 472962127, 472962155, 472962188, 472962212.
